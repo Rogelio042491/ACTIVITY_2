@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rogelio's Restaurant Menu</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fffaf0;
+      color: #333;
+    }
+
+    header {
+      background-color: #d35400;
+      color: white;
+      text-align: center;
+      padding: 1.5em 0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .menu-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    .menu-section {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      width: 300px;
+      padding: 20px;
+    }
+
+    .menu-section h2 {
+      border-bottom: 2px solid #c35500;
+      padding-bottom: 5px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      margin: 10px 0;
+    }
+
+    .menu-item span {
+      font-weight: bold;
+      color: #c35500;
+    }
+
+    footer {
+      background-color: #d35400;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      .menu-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Don Rogelio's Restaurant</h1>
+    <p>Fresh • Local • Delicious</p>
+  </header>
+
+  <section class="menu-container">
+    <div class="menu-section">
+      <h2>Appetizers</h2>
+      <div class="menu-item"><p>Lumpia (Spring Rolls)</p><span>Php 99</span></div>
+      <div class="menu-item"><p>Sisig</p><span>Php 45</span></div>
+      <div class="menu-item"><p>Tokwa't Baboy</p><span>Php 75</span></div>
+    </div>
+
+    <div class="menu-section">
+      <h2>Main Dishes</h2>
+      <div class="menu-item"><p>Adobo</p><span>Php 140</span></div>
+      <div class="menu-item"><p>Kare-Kare</p><span>Php 120.50</span></div>
+      <div class="menu-item"><p>Bulalo</p><span>Php 110.00</span></div>
+    </div>
+
+    <div class="menu-section">
+      <h2>Desserts</h2>
+      <div class="menu-item"><p>Halo-Halo</p><span>Php 5.50</span></div>
+      <div class="menu-item"><p>Leche Flan</p><span>Php 6.00</span></div>
+      <div class="menu-item"><p>Ube Halaya</p><span>Php 6.75</span></div>
+    </div>
+
+    <div class="menu-section">
+      <h2>Beverages</h2>
+      <div class="menu-item"><p>Coffee</p><span>Php 250</span></div>
+      <div class="menu-item"><p>Fresh Lemonade</p><span>Php 300</span></div>
+      <div class="menu-item"><p>Wine (Glass)</p><span>Php 700</span></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Gallardo Rogelio | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
